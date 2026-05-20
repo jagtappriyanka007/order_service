@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>order_service</RootNamespace>
+    <AssemblyName>order_service</AssemblyName>
+  </PropertyGroup>
+
+</Project>
